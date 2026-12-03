@@ -24,7 +24,7 @@
             </div>
         </header>
 
-        <header class="flex items-center justify-between gap-3 bg-white px-8">
+        <header class="flex items-center justify-between gap-3 bg-white px-8 border-b border-gray-300">
             <p class="font-montserrat font-bold text-2xl">Dashboard</p>
             <a href="notifikasi.html" class="flex flex-row items-center">
                 <svg width="20" height="25" viewBox="0 0 24 30" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -128,26 +128,62 @@
 
             <div class="border-t-2 border-[#DBE0EE]"></div>
             
-            <div class="flex w-full h-32 gap-4">
+            <div class="grid lg:grid-cols-4 grid-cols-2 lg:grid-rows-1 grid-rows-2 lg:min-h-32 h-fit gap-4">
 
-                <div class="bg-white w-full h-full p-4 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                    total aset terdaftar
+                <div class="bg-white border-b-8 border-[#234BCE] flex flex-col gap-2 w-full h-full p-3 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                    <p class="text-[#8990A8] text-sm uppercase font-medium font-poppins">permintaan peninjaman</p>
+                    <div>
+                        <p class="text-5xl font-space-grotesk font-semibold">30</p>              
+                    </div>
                 </div>
 
-                <div class="bg-white w-full h-full p-4 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                    total aset terdaftar
+                <div class="bg-white border-b-8 border-[#234BCE] flex flex-col gap-2 w-full h-full p-3 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                    <p class="text-[#8990A8] text-sm uppercase font-medium font-poppins">verifikasi pengembalian</p>
+                    <div>
+                        <p class="text-5xl font-space-grotesk font-semibold">5</p>              
+                    </div>
                 </div>
                 
-                <div class="bg-white w-full h-full p-4 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                    total aset terdaftar
+                <div class="bg-white border-b-8 border-[#CE2323] flex flex-col gap-2 w-full h-full p-3 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                    <p class="text-[#BC2300] text-sm uppercase font-medium font-poppins">aset belum dikembalikan</p>
+                    <div>
+                        <p class="text-5xl font-space-grotesk font-semibold">5</p>              
+                    </div>
                 </div>
 
-                <div class="bg-white w-full h-full p-4 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                    total aset terdaftar
+                <div class="bg-white border-b-8 border-[#CE2323] flex flex-col gap-2 w-full h-full p-3 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                    <p class="text-[#BC2300] text-sm uppercase font-medium font-poppins">aset butuh perbaikan</p>
+                    <div>
+                        <p class="text-5xl font-space-grotesk font-semibold">5</p>              
+                    </div>
                 </div>
 
             </div>
+
+            <div class="border-t-2 border-[#DBE0EE]"></div>
             
+            <div class="grid lg:grid-cols-4 grid-cols-2 lg:grid-rows-2 grid-rows-2 gap-4">
+                <div class="bg-white flex flex-col w-full h-full p-6 gap-2 lg:col-span-3 col-span-2 lg:row-span-2 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+
+                </div>
+
+                <div class="flex flex-col justify-center lg:col-span-1 lg:row-span-1 col-span-1">
+                    <div class="bg-white border-b-8 border-[#234BCE] flex flex-col gap-2 w-full h-full p-3 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                        <p class="text-[#8990A8] text-sm uppercase font-medium font-poppins">total aset terdaftar</p>
+                        <div>
+                            <p class="text-5xl font-space-grotesk font-semibold">5</p>              
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-center lg:col-span-1 lg:row-span-1 col-span-1">
+                    <div class="bg-white border-b-8 border-[#234BCE] flex flex-col gap-2 w-full h-full p-3 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                        <p class="text-[#8990A8] text-sm uppercase font-medium font-poppins">total aset dipinjam</p>
+                        <div>
+                            <p class="text-5xl font-space-grotesk font-semibold">5</p>              
+                        </div>
+                    </div>
+                </div>
+            </div>
         </main>
     </div>
 </body>
