@@ -1,5 +1,12 @@
 {
+  "scripts": {
+    "dev": "tailwindcss -i ./resources/css/input.css -o ./resources/css/output.css --watch",
+    "build": "tailwindcss -i ./resources/css/input.css -o ./resources/css/output.css"
+  },
   "dependencies": {
     "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5"
   }
 }

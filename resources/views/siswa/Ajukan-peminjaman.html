@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard SIMLAB</title>
+    <link rel="stylesheet" href="../../css/output.css">
+</head>
+
+<body class="flex flex-col h-screen">
+
+    <div class="grid h-full grid-cols-[16rem_1fr] grid-rows-[4rem_1fr]">
+
+        <header class="flex items-center gap-4 bg-[#000D60] px-4">
+            <button type="button"
+                class="hover:bg-[#212E83] cursor-pointer duration-75 flex flex-row items-center justify-center w-10 h-10 rounded-lg">
+                <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line y1="2.5" x2="30" y2="2.5" stroke-width="5" stroke="white" />
+                    <line y1="15" x2="30" y2="15" stroke-width="6" stroke="white" />
+                    <line y1="27.5" x2="30" y2="27.5" stroke-width="5" stroke="white" />
+                </svg>
+
+            </button>
+            <div class="flex flex-row items-center">
+                <a href="dashboard.html" class="text-white font-syne font-bold text-3xl uppercase">simlab</a>
+            </div>
+        </header>
+
+        <header class="flex items-center justify-between gap-3 bg-white px-8 border-b border-gray-300">
+            <p class="font-montserrat font-bold text-2xl">Dashboard</p>
+            <a href="notifikasi.html" class="flex flex-row items-center">
+                <svg width="20" height="25" viewBox="0 0 24 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M0 25.5V22.5H3V12C3 9.925 3.625 8.0875 4.875 6.4875C6.125 4.8625 7.75 3.8 9.75 3.3V2.25C9.75 1.625 9.9625 1.1 10.3875 0.674998C10.8375 0.224999 11.375 0 12 0C12.625 0 13.15 0.224999 13.575 0.674998C14.025 1.1 14.25 1.625 14.25 2.25V3.3C16.25 3.8 17.875 4.8625 19.125 6.4875C20.375 8.0875 21 9.925 21 12V22.5H24V25.5H0ZM12 30C11.175 30 10.4625 29.7125 9.8625 29.1375C9.2875 28.5375 9 27.825 9 27H15C15 27.825 14.7 28.5375 14.1 29.1375C13.525 29.7125 12.825 30 12 30ZM6 22.5H18V12C18 10.35 17.4125 8.9375 16.2375 7.7625C15.0625 6.5875 13.65 6 12 6C10.35 6 8.9375 6.5875 7.7625 7.7625C6.5875 8.9375 6 10.35 6 12V22.5Z"
+                        fill="#1D1B20" />
+                </svg>
+            </a>
+        </header>
+
+        <aside class="flex flex-col justify-between">
+            <nav class="flex flex-col gap-4 p-4 font-space-grotesk text-white text-lg">
+
+                <a href="dashboard.html" class=" hover:bg-[#003DC7] flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.6667 10V0H30V10H16.6667ZM0 16.6667V0H13.3333V16.6667H0ZM16.6667 30V13.3333H30V30H16.6667ZM0 30V20H13.3333V30H0ZM3.33333 13.3333H10V3.33333H3.33333V13.3333ZM20 26.6667H26.6667V16.6667H20V26.6667ZM20 6.66667H26.6667V3.33333H20V6.66667ZM3.33333 26.6667H10V23.3333H3.33333V26.6667Z"
+                                fill="white" />
+                        </svg>
+                    </div>
+                    <span class="truncate">Dashboard</span>
+                </a>
+
+                <a href="Ajukan-peminjaman.html"
+                    class="bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M29.9679 0H0V3V19.5H15.9829V16.5H2.90012V3H6.10234H9.30455H15.709H22.8385H26.4717V8H29.9679V0Z"
+                                fill="white" />
+                            <path d="M29.999 30H18.3984V12H29.999V30ZM21.2988 15V27H27.0996V15H21.2988Z" fill="white" />
+                            <path d="M0 27H15.9829V30H0V27Z" fill="white" />
+                            <path d="M3.99512 24H15.9823V26H3.99512V24Z" fill="white" />
+                            <path d="M6.99316 21H15.9835V23H6.99316V21Z" fill="white" />
+                            <rect x="23.2324" y="17" width="1.93341" height="2" fill="white" />
+                        </svg>
+                    </div>
+                    <span class="truncate">Ajukan Peminjaman</span>
+                </a>
+
+                <a href="riwayat.html"
+                    class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                            class="bi bi-clock-history" viewBox="0 0 16 16">
+                            <path
+                                d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+                            <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+                            <path
+                                d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+                        </svg>
+
+                    </div>
+                    <span class="truncate">Riwayat</span>
+                </a>
+
+            </nav>
+
+            <div class="h-auto border-t-2 border-white py-4 px-4 flex gap-4 font-montserrat items-center">
+                <div class="bg-white rounded-full h-10 w-10">
+                    <img src="../../../public/images/profile.png" alt="Profile" class="w-full h-full">
+                </div>
+                <div class="flex flex-col">
+                    <p class="text-base text-white font-semibold">Nama User</p>
+                    <p class="text-sm text-white font-semibold">User</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="overflow-y-auto px-8 py-10 flex flex-col gap-6">
+
+            <section
+                class="bg-white flex flex-col w-full h-fit p-6 gap-6 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+
+                <div class=" flex-col w-full h-full lg:rounded-l-lg rounded-t-lg justify-center items-center">
+                    <h1 class="text-4xl font-bold font-montserrat italic text-gray-800">Formulir Peminjaman
+                    </h1>
+                </div>
+
+                <div class="border-t-2 border-[#DBE0EE]"></div>
+
+                <div class="grid lg:grid-cols-2 grid-rows w-full h-fit gap-6">
+                    <!-- Sisi Kiri -->
+                    <div class="bg-amber-300 flex flex-col w-full h-fit">
+                        <form class="w-full h-fit flex flex-col gap-4">
+
+                            <!-- Pantes si gapnya nggak nambah, wong formnya blum jadi pake grid atau flex -->
+                            <div class="flex flex-col">
+                                <label class="block text-lg font-montserrat font-semibold text-gray-700">Nama</label>
+                                <input type="text" placeholder="Syabil Arkan Dhiya Kavi"
+                                    class="bg-[#E7EAF2] w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-poppins">
+                            </div>
+
+                            <div class="flex flex-col">
+                                <label class="block text-lg font-montserrat font-semibold text-gray-700">Kelas</label>
+                                <input type="text" placeholder="XII RPL 2"
+                                    class="bg-[#E7EAF2] w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-poppins">
+                            </div>
+
+                            <div class="flex flex-col">
+                                <label class="block text-lg font-montserrat font-semibold text-gray-700">NIS</label>
+                                <input type="text" placeholder="12404004478"
+                                    class="bg-[#E7EAF2] w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-poppins">
+                            </div>
+
+                            <div class="flex flex-col">
+                                <label class="block text-lg font-montserrat font-semibold text-gray-700">Tanggal
+                                    Peminjaman</label>
+                                <input type="date"
+                                    class="bg-[#E7EAF2] w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-poppins">
+                            </div>
+
+                            <div class="flex flex-col">
+                                <label class="block text-lg font-montserrat font-semibold text-gray-700">Tanggal
+                                    Pengembalian</label>
+                                <input type="date"
+                                    class="bg-[#E7EAF2] w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all font-poppins">
+                            </div>
+                        </form>
+                    </div>
+                    <!-- Sisi kanan -->
+                    <div class="bg-violet-600 flex flex-col w-full h-fit">
+                        <p>Cari Alat</p>
+                        <textarea name="" id=""></textarea>
+                        <p>Cari Alat</p>
+                        <p>Cari Alat</p>
+                        <p>Cari Alat</p>
+                    </div>
+
+                </div>
+
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
