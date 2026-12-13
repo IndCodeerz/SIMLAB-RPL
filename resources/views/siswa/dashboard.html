@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../../../public/images/logo.png">
     <title>Dashboard SIMLAB</title>
     <link rel="stylesheet" href="../../css/output.css">
 </head>
@@ -29,13 +30,7 @@
 
         <header class="flex items-center justify-between gap-3 bg-white px-8 border-b border-gray-300">
             <p class="font-montserrat font-bold text-2xl">Dashboard</p>
-            <a href="notifikasi.html" class="flex flex-row items-center">
-                <svg width="20" height="25" viewBox="0 0 24 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path
-                        d="M0 25.5V22.5H3V12C3 9.925 3.625 8.0875 4.875 6.4875C6.125 4.8625 7.75 3.8 9.75 3.3V2.25C9.75 1.625 9.9625 1.1 10.3875 0.674998C10.8375 0.224999 11.375 0 12 0C12.625 0 13.15 0.224999 13.575 0.674998C14.025 1.1 14.25 1.625 14.25 2.25V3.3C16.25 3.8 17.875 4.8625 19.125 6.4875C20.375 8.0875 21 9.925 21 12V22.5H24V25.5H0ZM12 30C11.175 30 10.4625 29.7125 9.8625 29.1375C9.2875 28.5375 9 27.825 9 27H15C15 27.825 14.7 28.5375 14.1 29.1375C13.525 29.7125 12.825 30 12 30ZM6 22.5H18V12C18 10.35 17.4125 8.9375 16.2375 7.7625C15.0625 6.5875 13.65 6 12 6C10.35 6 8.9375 6.5875 7.7625 7.7625C6.5875 8.9375 6 10.35 6 12V22.5Z"
-                        fill="#1D1B20" />
-                </svg>
-            </a>
+
         </header>
 
         <aside class="flex flex-col justify-between">
@@ -69,6 +64,18 @@
                     <span class="truncate">Ajukan Peminjaman</span>
                 </a>
 
+                <a href="pengembalian.html"
+                    class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                            class="bi bi-arrow-90deg-left" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M1.146 4.854a.5.5 0 0 1 0-.708l4-4a.5.5 0 1 1 .708.708L2.707 4H12.5A2.5 2.5 0 0 1 15 6.5v8a.5.5 0 0 1-1 0v-8A1.5 1.5 0 0 0 12.5 5H2.707l3.147 3.146a.5.5 0 1 1-.708.708z" />
+                        </svg>
+                    </div>
+                    <span class="truncate">Pengembalian Barang</span>
+                </a>
+
                 <a href="riwayat.html"
                     class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
                     <div class="w-10 flex flex-row justify-center">
@@ -87,7 +94,8 @@
 
             </nav>
 
-            <div class="h-auto border-t-2 border-white py-4 px-4 flex gap-4 font-montserrat items-center">
+            <a href="akun.html"
+                class="h-auto border-t-2 border-white py-4 px-4 flex gap-4 font-montserrat items-center hover:bg-[#003DC7] duration-150">
                 <div class="bg-white rounded-full h-10 w-10">
                     <img src="../../../public/images/profile.png" alt="Profile" class="w-full h-full">
                 </div>
@@ -95,7 +103,7 @@
                     <p class="text-base text-white font-semibold">Nama User</p>
                     <p class="text-sm text-white font-semibold">User</p>
                 </div>
-            </div>
+            </a>
         </aside>
 
         <main class="overflow-y-auto px-8 py-10 flex flex-col gap-6">
@@ -125,28 +133,22 @@
 
                 </div> -->
                 <div
-                    class="bg-[#E7EAF2] flex flex-col w-full h-full p-6 justfy-center items-center gap-2 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                    <p class="text-black text-3xl font-montserrat font-bold">Nama Alat</p>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="black"
-                        class="bi bi-camera-video-off-fill" viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M10.961 12.365a2 2 0 0 0 .522-1.103l3.11 1.382A1 1 0 0 0 16 11.731V4.269a1 1 0 0 0-1.406-.913l-3.111 1.382A2 2 0 0 0 9.5 3H4.272zm-10.114-9A2 2 0 0 0 0 5v6a2 2 0 0 0 2 2h5.728zm9.746 11.925-10-14 .814-.58 10 14z" />
-                    </svg>
-                    <p class="text-black font-ibm-plex-mono">Sisa waktu</p>
+                    class="bg-[#E7EAF2] flex flex-col w-full h-full p-6 justify-center items-center gap-2 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-6 border-blue-600 duration-150">
+                    <p class="text-black text-3xl font-montserrat font-bold">Mouse</p>
+                    <img src="../../../public/images/mouse.png" class="mt-auto" alt="">
+                    <p class="text-black font-ibm-plex-mono">1 hari 20 jam 3 menit</p>
                 </div>
-                <div
-                    class="bg-[#E7EAF2] flex flex-col w-full h-full p-6 justfy-center items-center gap-2 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                    <p class="text-black text-3xl font-montserrat font-bold">Nama Alat</p>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="black"
-                        class="bi bi-camera-video-off-fill" viewBox="0 0 16 16">
-                        <path fill-rule="evenodd"
-                            d="M10.961 12.365a2 2 0 0 0 .522-1.103l3.11 1.382A1 1 0 0 0 16 11.731V4.269a1 1 0 0 0-1.406-.913l-3.111 1.382A2 2 0 0 0 9.5 3H4.272zm-10.114-9A2 2 0 0 0 0 5v6a2 2 0 0 0 2 2h5.728zm9.746 11.925-10-14 .814-.58 10 14z" />
-                    </svg>
-                    <p class="text-black font-ibm-plex-mono">Sisa waktu</p>
 
-                </div>
                 <div
-                    class="bg-[#dadada] flex flex-col w-full h-full p-6 justfy-center items-center gap-2 font-ibm-plex-mono font-medium italic rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                    class="bg-[#E7EAF2] flex flex-col w-full h-full p-6 justify-center items-center gap-2 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-6 border-blue-600 duration-150">
+                    <p class="text-black text-3xl font-montserrat font-bold">Keyboard</p>
+                    <img src="../../../public/images/keyboard.png" class="mt-auto" alt="">
+                    <p class="text-black font-ibm-plex-mono">1 hari 20 jam 3 menit</p>
+                </div>
+
+
+                <div
+                    class="bg-[#dadada] flex flex-col w-full h-full p-6 justify-center items-center gap-2 font-ibm-plex-mono font-medium italic rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-6 border-red-800 duration-150">
                     <svg width="200" height="auto" viewBox="0 0 295 169" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path
                             d="M192.885 159.961L192.305 162.904L192.885 159.961ZM147.478 123.274L144.955 124.898V124.898L147.478 123.274ZM132.155 46.8855L134.936 48.0104V48.0104L132.155 46.8855ZM165.53 14.3974L165.909 17.3734L165.53 14.3974ZM206.56 39.4268L209.088 37.8123L206.56 39.4268ZM198.174 100.555L195.468 99.2607L195.425 99.3501L195.388 99.442L198.174 100.555ZM178.032 116.871L179.423 119.529V119.529L178.032 116.871ZM124.684 130.785L124.773 127.787L124.684 130.785ZM283.525 152.465L283.278 149.475C279.062 149.824 275.212 150.323 271.626 150.917L272.117 153.877L272.608 156.837C276.041 156.267 279.728 155.789 283.772 155.455L283.525 152.465ZM249.737 158.992L249.001 156.083C241.967 157.863 235.17 159.379 226.95 159.884L227.134 162.879L227.318 165.873C236.1 165.334 243.324 163.709 250.473 161.9L249.737 158.992ZM204.23 161.858L204.629 158.884C201.171 158.421 197.465 157.806 193.465 157.017L192.885 159.961L192.305 162.904C196.414 163.714 200.242 164.35 203.831 164.831L204.23 161.858ZM192.885 159.961L193.465 157.017C190.989 156.529 188.673 155.932 186.497 155.232L185.578 158.088L184.659 160.943C187.071 161.719 189.613 162.373 192.305 162.904L192.885 159.961ZM172.05 151.538L173.735 149.056C169.85 146.418 166.373 143.241 163.06 139.527L160.821 141.524L158.583 143.521C162.154 147.525 165.995 151.053 170.365 154.02L172.05 151.538ZM151.641 129.568L154.117 127.874C152.759 125.888 151.393 123.813 150 121.65L147.478 123.274L144.955 124.898C146.369 127.093 147.766 129.216 149.165 131.262L151.641 129.568ZM147.478 123.274L150 121.65C148.164 118.798 146.405 115.951 144.747 113.103L142.154 114.612L139.562 116.121C141.273 119.061 143.08 121.986 144.955 124.898L147.478 123.274ZM133.158 96.3995L135.949 95.3013C133.484 89.0347 131.766 82.7611 131.034 76.434L128.054 76.779L125.074 77.124C125.877 84.0661 127.751 90.8493 130.366 97.4977L133.158 96.3995ZM129.101 56.5738L132.027 57.2379C132.716 54.2011 133.675 51.1268 134.936 48.0104L132.155 46.8855L129.374 45.7606C127.995 49.1689 126.938 52.5511 126.175 55.9096L129.101 56.5738ZM132.155 46.8855L134.936 48.0104C136.502 44.1385 138.151 40.5065 139.97 37.1845L137.338 35.7438L134.707 34.3031C132.742 37.8916 130.996 41.7499 129.374 45.7606L132.155 46.8855ZM153.849 18.0116L155.256 20.6616C158.331 19.0298 161.838 17.8918 165.909 17.3734L165.53 14.3974L165.151 11.4215C160.396 12.0268 156.189 13.374 152.443 15.3615L153.849 18.0116ZM165.53 14.3974L165.909 17.3734C170.012 16.851 173.824 17.1501 177.382 18.1009L178.156 15.2026L178.931 12.3043C174.62 11.1522 170.024 10.801 165.151 11.4215L165.53 14.3974ZM198.97 29.2179L196.717 31.1984C199.334 34.1758 201.769 37.4989 204.031 41.0413L206.56 39.4268L209.088 37.8123C206.695 34.0637 204.079 30.486 201.224 27.2373L198.97 29.2179ZM206.56 39.4268L204.031 41.0413C205.189 42.8541 206.023 44.9972 206.56 47.4295L209.49 46.7821L212.419 46.1347C211.762 43.1609 210.697 40.3315 209.088 37.8123L206.56 39.4268ZM209.807 62.6313L206.83 62.2602C206.2 67.3188 205.009 72.5104 203.613 77.371L206.497 78.1989L209.38 79.0268C210.833 73.9666 212.104 68.4581 212.784 63.0024L209.807 62.6313ZM201.311 93.2538L198.525 92.1414C197.644 94.3481 196.875 96.1388 196.328 97.3733C196.054 97.9904 195.836 98.468 195.689 98.7885C195.615 98.9488 195.558 99.0697 195.521 99.1492C195.502 99.1889 195.488 99.2182 195.479 99.2369C195.475 99.2463 195.472 99.2529 195.47 99.2569C195.469 99.2589 195.468 99.2602 195.468 99.2609C195.468 99.2612 195.468 99.2613 195.468 99.2613C195.468 99.2613 195.468 99.2613 195.468 99.2612C195.468 99.2611 195.468 99.261 195.468 99.261C195.468 99.2609 195.468 99.2607 198.174 100.555C200.881 101.849 200.881 101.849 200.881 101.849C200.881 101.849 200.881 101.849 200.881 101.849C200.881 101.849 200.881 101.848 200.882 101.848C200.882 101.847 200.882 101.846 200.883 101.845C200.884 101.843 200.885 101.84 200.887 101.837C200.89 101.83 200.895 101.82 200.9 101.808C200.912 101.783 200.929 101.748 200.95 101.702C200.994 101.61 201.056 101.477 201.136 101.303C201.296 100.957 201.526 100.451 201.813 99.8043C202.386 98.5111 203.185 96.6511 204.097 94.3662L201.311 93.2538ZM198.174 100.555C195.388 99.442 195.389 99.4409 195.389 99.4398C195.39 99.4394 195.39 99.4383 195.39 99.4375C195.391 99.4361 195.391 99.4347 195.392 99.4333C195.393 99.4305 195.394 99.4278 195.395 99.4252C195.397 99.4201 195.399 99.4155 195.401 99.4114C195.404 99.4031 195.407 99.3968 195.409 99.3924C195.413 99.3835 195.413 99.3824 195.41 99.3887C195.405 99.4014 195.384 99.4441 195.347 99.5154C195.272 99.6578 195.126 99.9154 194.885 100.276C194.402 100.996 193.533 102.134 192.067 103.59L194.181 105.718L196.295 107.847C198.029 106.125 199.156 104.681 199.871 103.614C200.227 103.081 200.48 102.644 200.654 102.315C200.741 102.15 200.808 102.013 200.858 101.905C200.883 101.85 200.903 101.803 200.92 101.764C200.929 101.744 200.936 101.726 200.943 101.71C200.946 101.702 200.949 101.695 200.952 101.688C200.954 101.684 200.955 101.681 200.956 101.678C200.957 101.676 200.958 101.674 200.958 101.673C200.959 101.672 200.959 101.671 200.959 101.671C200.96 101.669 200.96 101.668 198.174 100.555ZM183.747 113.642L182.18 111.084C180.537 112.091 178.698 113.137 176.642 114.213L178.032 116.871L179.423 119.529C181.594 118.394 183.551 117.28 185.315 116.2L183.747 113.642ZM178.032 116.871L176.642 114.213C172.701 116.274 168.553 118.193 164.273 119.901L165.385 122.687L166.497 125.474C170.972 123.688 175.306 121.683 179.423 119.529L178.032 116.871ZM138.572 129.984L138.16 127.012C133.638 127.638 129.151 127.917 124.773 127.787L124.684 130.785L124.595 133.784C129.346 133.925 134.17 133.622 138.984 132.955L138.572 129.984ZM124.684 130.785L124.773 127.787C121.1 127.678 117.494 127.477 113.948 127.182L113.699 130.172L113.45 133.162C117.108 133.466 120.82 133.672 124.595 133.784L124.684 130.785ZM91.9359 127.019L92.5567 124.084C85.4891 122.589 78.6019 120.63 71.8162 118.167L70.7926 120.987L69.769 123.807C76.8222 126.367 83.9788 128.402 91.315 129.954L91.9359 127.019ZM50.6855 112.088L52.0777 109.431C48.934 107.784 45.7936 106.015 42.6483 104.118L41.0995 106.688L39.5508 109.257C42.7952 111.213 46.04 113.041 49.2934 114.745L50.6855 112.088Z"
@@ -167,7 +169,8 @@
                             transform="matrix(0.489928 -0.871751 0.871766 0.489944 13.459 101.138)" fill="#A8A8A8" />
                     </svg>
 
-                    <p class="text-[#A8A8A8] inline">Kosong,<a href="#" class="underline text-blue-800">Pinjam?</a> </p>
+                    <p class="text-[#A8A8A8] inline">Kosong,<a href="Ajukan-peminjaman.html"
+                            class="underline text-blue-800 cursor-">Pinjam?</a> </p>
                 </div>
 
             </div>
@@ -175,54 +178,37 @@
             <!-- top sinco alat sering dipinjam -->
             <div
                 class="bg-white flex flex-col w-auto h-auto px-6 py-4 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] justify-center h">
-                <p class="font-montserrat font-bold text-3xl italic pb-2">Alat Paling Banyak Dipinjam Bulan Ini</p>
+                <p class="font-montserrat font-bold text-3xl italic pb-3">Alat Paling Banyak Dipinjam Bulan Ini</p>
                 <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
 
-                    <div
-                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square p-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                        <p class="text-black text-2xl font-montserrat font-normal">Nama Alat</p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="black"
-                            class="bi bi-camera-video-off-fill" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M10.961 12.365a2 2 0 0 0 .522-1.103l3.11 1.382A1 1 0 0 0 16 11.731V4.269a1 1 0 0 0-1.406-.913l-3.111 1.382A2 2 0 0 0 9.5 3H4.272zm-10.114-9A2 2 0 0 0 0 5v6a2 2 0 0 0 2 2h5.728zm9.746 11.925-10-14 .814-.58 10 14z" />
-                        </svg>
-                    </div>
-                    <div
-                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square p-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                        <p class="text-black text-2xl font-montserrat font-normal">Nama Alat</p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="black"
-                            class="bi bi-camera-video-off-fill" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M10.961 12.365a2 2 0 0 0 .522-1.103l3.11 1.382A1 1 0 0 0 16 11.731V4.269a1 1 0 0 0-1.406-.913l-3.111 1.382A2 2 0 0 0 9.5 3H4.272zm-10.114-9A2 2 0 0 0 0 5v6a2 2 0 0 0 2 2h5.728zm9.746 11.925-10-14 .814-.58 10 14z" />
-                        </svg>
-                    </div>
-                    <div
-                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square p-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                        <p class="text-black text-2xl font-montserrat font-normal">Nama Alat</p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="black"
-                            class="bi bi-camera-video-off-fill" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M10.961 12.365a2 2 0 0 0 .522-1.103l3.11 1.382A1 1 0 0 0 16 11.731V4.269a1 1 0 0 0-1.406-.913l-3.111 1.382A2 2 0 0 0 9.5 3H4.272zm-10.114-9A2 2 0 0 0 0 5v6a2 2 0 0 0 2 2h5.728zm9.746 11.925-10-14 .814-.58 10 14z" />
-                        </svg>
-                    </div>
-                    <div
-                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square p-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                        <p class="text-black text-2xl font-montserrat font-normal">Nama Alat</p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="black"
-                            class="bi bi-camera-video-off-fill" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M10.961 12.365a2 2 0 0 0 .522-1.103l3.11 1.382A1 1 0 0 0 16 11.731V4.269a1 1 0 0 0-1.406-.913l-3.111 1.382A2 2 0 0 0 9.5 3H4.272zm-10.114-9A2 2 0 0 0 0 5v6a2 2 0 0 0 2 2h5.728zm9.746 11.925-10-14 .814-.58 10 14z" />
-                        </svg>
-                    </div>
-                    <div
-                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square p-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
-                        <p class="text-black text-2xl font-montserrat font-normal">Nama Alat</p>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="black"
-                            class="bi bi-camera-video-off-fill" viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M10.961 12.365a2 2 0 0 0 .522-1.103l3.11 1.382A1 1 0 0 0 16 11.731V4.269a1 1 0 0 0-1.406-.913l-3.111 1.382A2 2 0 0 0 9.5 3H4.272zm-10.114-9A2 2 0 0 0 0 5v6a2 2 0 0 0 2 2h5.728zm9.746 11.925-10-14 .814-.58 10 14z" />
-                        </svg>
-                    </div>
+                    <a href="#"
+                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square pt-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-2 border-blue-600 duration-150">
+                        <p class="text-black text-2xl font-montserrat font-normal">Kabel HDMI</p>
+                        <img src="../../../public/images/hdmi.png" class="w-auto h-30 mt-auto" alt="">
+                    </a>
+
+                    <!-- bg-linear-to-b from-red-500 via-red-500 via-20% to-blue-500 buat gradasi atas ke bawah -->
+                    <a
+                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square pt-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-2 border-blue-600 duration-150">
+                        <p class="text-black text-2xl font-montserrat font-normal">Mouse</p>
+                        <img src="../../../public/images/mouse.png" class="mt-auto" alt="">
+                    </a>
+                    <a
+                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square pt-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-2 border-blue-600 duration-150">
+                        <p class="text-black text-2xl font-montserrat font-normal">Keyboard</p>
+                        <img src="../../../public/images/keyboard.png" class="mt-auto">
+                    </a>
+                    <a
+                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square pt-2 justify-center items-center rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-2 border-blue-600 duration-150">
+                        <p class="text-black text-2xl font-montserrat font-normal">Terminal</p>
+                        <img src="../../../public/images/stopkontak.png" class="mt-auto" alt="">
+                    </a>
+                    <a
+                        class="bg-[#E7EAF2] flex flex-col w-full h-full aspect-square pt-2 justify-center items-center rounded-lg gap-2 shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)] hover:border-2 border-blue-600 duration-150">
+                        <p class="text-black text-2xl font-montserrat font-normal">HDMI to VGA</p>
+                        <img src="../../../public/images/hdmivga.png" class="w-auto h-30 mt-auto" alt="">
+
+                    </a>
 
                 </div>
             </div>
