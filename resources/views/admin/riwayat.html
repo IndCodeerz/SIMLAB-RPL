@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Peminjaman</title>
+    <link rel="stylesheet" href="../../css/output.css">
+</head>
+<body class="flex flex-col h-screen">
+
+    <div class="grid h-full grid-cols-[16rem_1fr] grid-rows-[4rem_1fr]">
+
+        <header class="flex items-center gap-4 bg-[#000D60] px-4">
+            <button type="button" class="hover:bg-[#212E83] cursor-pointer duration-75 flex flex-row items-center justify-center w-10 h-10 rounded-lg">
+                <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line y1="2.5" x2="30" y2="2.5" stroke-width="5" stroke="white"/>
+                    <line y1="15" x2="30" y2="15" stroke-width="6" stroke="white"/>
+                    <line y1="27.5" x2="30" y2="27.5" stroke-width="5" stroke="white"/>
+                </svg>
+
+            </button>
+            <div class="flex flex-row items-center">
+                <a href="dashboard.html" class="text-white font-syne font-bold text-3xl uppercase">simlab</a>
+            </div>
+        </header>
+
+        <header class="flex items-center justify-between gap-3 bg-white px-8 border-b border-gray-300">
+            <p class="font-montserrat font-bold text-2xl">Riwayat Peminjaman</p>
+        </header>
+
+        <aside class="flex flex-col justify-between">
+            <nav class="flex flex-col gap-4 p-4 font-space-grotesk text-white text-lg">
+                
+                <a href="dashboard.html" class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16.6667 10V0H30V10H16.6667ZM0 16.6667V0H13.3333V16.6667H0ZM16.6667 30V13.3333H30V30H16.6667ZM0 30V20H13.3333V30H0ZM3.33333 13.3333H10V3.33333H3.33333V13.3333ZM20 26.6667H26.6667V16.6667H20V26.6667ZM20 6.66667H26.6667V3.33333H20V6.66667ZM3.33333 26.6667H10V23.3333H3.33333V26.6667Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <span class="truncate">Dashboard</span>
+                </a>
+
+                <a href="inventaris.html" class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M27 30H3V7H27V30ZM6.19922 11V26H23.7988V11H6.19922Z" fill="white"/>
+                            <path d="M30 11H0V0H30V11ZM4 1.91309V9.08691H26V1.91309H4Z" fill="white"/>
+                            <rect x="10" y="15" width="10" height="3" fill="white"/>
+                        </svg>
+                    </div>
+                    <span class="truncate">Inventaris Alat</span>
+                </a>
+                
+                <a href="peminjaman.html" class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 0L20.1427 -1.68609e-07L6 -7.86805e-07L6 5L10 5L10 4L20 4L20 5L24 5L24 0Z" fill="white"/>
+                            <mask id="stroke0_2209_2232" fill="white">
+                            <path d="M24 0L20.1427 -1.68609e-07L6 -7.86805e-07L6 5L10 5L10 4L20 4L20 5L24 5L24 0Z"/>
+                            </mask>
+                            <path d="M20.1427 -1.68609e-07L24 0L24 5L20 5L20 4L10 4L10 5L6 5L6 -7.86805e-07L20.1427 -1.68609e-07Z" stroke-width="2" stroke="white" mask="url(#stroke0_2209_2232)"/>
+                            <path d="M30 30H0V7H30V30ZM3.99902 11V26H25.999V11H3.99902Z" fill="white"/>
+                            <line x1="11" y1="20" x2="19" y2="20" stroke-width="2" stroke="white"/>
+                        </svg>
+                    </div>
+                    <span class="truncate">Peminjaman</span>
+                </a>
+
+                <a href="pengembalian.html" class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M29.9679 0H0V3V19.5H15.9829V16.5H2.90012V3H6.10234H9.30455H15.709H22.8385H26.4717V8H29.9679V0Z" fill="white"/>
+                            <path d="M29.999 30H18.3984V12H29.999V30ZM21.2988 15V27H27.0996V15H21.2988Z" fill="white"/>
+                            <path d="M0 27H15.9829V30H0V27Z" fill="white"/>
+                            <path d="M3.99512 24H15.9823V26H3.99512V24Z" fill="white"/>
+                            <path d="M6.99316 21H15.9835V23H6.99316V21Z" fill="white"/>
+                            <rect x="23.2324" y="17" width="1.93341" height="2" fill="white"/>
+                        </svg>
+                    </div>
+                    <span class="truncate">Pengembalian</span>
+                </a>
+
+                <a href="riwayat.html" class="bg-[#003DC7] flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 31 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="1.5" y="1.5" width="28" height="27" stroke-width="3" stroke="white"/>
+                            <line x1="5" y1="7.5" x2="26" y2="7.5" stroke-width="3" stroke="white"/>
+                            <line x1="10" y1="12.5" x2="26" y2="12.5" stroke-width="3" stroke="white"/>
+                            <line x1="5" y1="11.5" x2="8" y2="11.5" stroke-width="3" stroke="white"/>
+                            <line x1="5" y1="17.5" x2="19" y2="17.5" stroke-width="3" stroke="white"/>
+                            <line x1="21" y1="17.5" x2="26" y2="17.5" stroke-width="3" stroke="white"/>
+                            <line x1="5" y1="22.5" x2="14" y2="22.5" stroke-width="3" stroke="white"/>
+                            <line x1="16" y1="22.5" x2="26" y2="22.5" stroke-width="3" stroke="white"/>
+                        </svg>
+
+                    </div>
+                    <span class="truncate">Riwayat</span>
+                </a>
+
+            </nav>
+
+            <div class="h-auto border-t-2 border-white py-4 px-4 flex gap-4 font-montserrat items-center">
+                <div class="bg-white rounded-full h-10 w-10">
+                    <img src="../../../public/images/profile.png" alt="Profile" class="w-full h-full">
+                </div>
+                <div class="flex flex-col">
+                    <p class="text-base text-white font-semibold">Nama User</p>
+                    <p class="text-sm text-white font-semibold">Admin</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="overflow-y-auto px-8 py-10 flex flex-col gap-6">
+
+            <section class="bg-white flex flex-col w-full h-fit p-6 gap-3 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                <div class="bg-[#DDE1FF] flex items-center gap-2 w-full h-8 px-3 rounded-lg">
+                    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="8" cy="8" r="6" stroke="#18267B" stroke-width="2"/>
+                        <line x1="12.5" y1="12.5" x2="19" y2="19" stroke="#18267B" stroke-width="2"/>
+                    </svg>
+                    <input type="text" placeholder="Cari kode aset/barang" class="bg-transparent text-[#18267B] font-montserrat text-sm w-full outline-none placeholder:text-[#18267B]/60">
+                </div>
+                <div class="grid lg:grid-cols-4 grid-cols-2 gap-3">
+                    <div class="relative">
+                        <select class="appearance-none cursor-pointer bg-[#DDE1FF] text-[#18267B] font-montserrat font-semibold text-xs w-full h-8 pl-3 pr-8 rounded-lg outline-none">
+                            <option>Jenis</option>
+                        </select>
+                        <div class="pointer-events-none absolute right-3 top-0 h-full flex items-center">
+                            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="#18267B" stroke-width="2"/></svg>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <select class="appearance-none cursor-pointer bg-[#DDE1FF] text-[#18267B] font-montserrat font-semibold text-xs w-full h-8 pl-3 pr-8 rounded-lg outline-none">
+                            <option>Status</option>
+                        </select>
+                        <div class="pointer-events-none absolute right-3 top-0 h-full flex items-center">
+                            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="#18267B" stroke-width="2"/></svg>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <select class="appearance-none cursor-pointer bg-[#DDE1FF] text-[#18267B] font-montserrat font-semibold text-xs w-full h-8 pl-3 pr-8 rounded-lg outline-none">
+                            <option>[Filter]</option>
+                        </select>
+                        <div class="pointer-events-none absolute right-3 top-0 h-full flex items-center">
+                            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="#18267B" stroke-width="2"/></svg>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <select class="appearance-none cursor-pointer bg-[#DDE1FF] text-[#18267B] font-montserrat font-semibold text-xs w-full h-8 pl-3 pr-8 rounded-lg outline-none">
+                            <option>Cari berdasarkan</option>
+                        </select>
+                        <div class="pointer-events-none absolute right-3 top-0 h-full flex items-center">
+                            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="#18267B" stroke-width="2"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white w-full h-fit rounded-lg overflow-x-auto shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+                <table class="w-full font-montserrat text-gray-800 whitespace-nowrap">
+                    <thead class="bg-[#234BCE] text-white">
+                        <tr>
+                            <th class="px-4 py-3 text-left font-semibold uppercase text-sm">No.</th>
+                            <th class="px-4 py-3 text-left font-semibold uppercase text-sm">Nama Siswa</th>
+                            <th class="px-4 py-3 text-left font-semibold uppercase text-sm">Kelas</th>
+                            <th class="px-4 py-3 text-left font-semibold uppercase text-sm">Alat</th>
+                            <th class="px-4 py-3 text-left font-semibold uppercase text-sm">Tgl. Pinjam</th>
+                            <th class="px-4 py-3 text-left font-semibold uppercase text-sm">Tgl. Pengembalian</th>
+                            <th class="px-4 py-3 text-center font-semibold uppercase text-sm">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">1</td>
+                            <td class="px-4 py-3 font-semibold">John Doe</td>
+                            <td class="px-4 py-3">XI RPL 1</td>
+                            <td class="px-4 py-3">Mouse Kabel</td>
+                            <td class="px-4 py-3">11/11/2026</td>
+                            <td class="px-4 py-3">13/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">2</td>
+                            <td class="px-4 py-3 font-semibold">Siti Aminah</td>
+                            <td class="px-4 py-3">XI RPL 2</td>
+                            <td class="px-4 py-3">Keyboard USB</td>
+                            <td class="px-4 py-3">11/11/2026</td>
+                            <td class="px-4 py-3">13/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">3</td>
+                            <td class="px-4 py-3 font-semibold">Budi Santoso</td>
+                            <td class="px-4 py-3">X TKJ 1</td>
+                            <td class="px-4 py-3">Headphone</td>
+                            <td class="px-4 py-3">12/11/2026</td>
+                            <td class="px-4 py-3">14/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">4</td>
+                            <td class="px-4 py-3 font-semibold">Rina Wulandari</td>
+                            <td class="px-4 py-3">XII RPL 1</td>
+                            <td class="px-4 py-3">Webcam</td>
+                            <td class="px-4 py-3">12/11/2026</td>
+                            <td class="px-4 py-3">15/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">5</td>
+                            <td class="px-4 py-3 font-semibold">Ahmad Fauzi</td>
+                            <td class="px-4 py-3">X TKJ 2</td>
+                            <td class="px-4 py-3">Mouse Kabel</td>
+                            <td class="px-4 py-3">13/11/2026</td>
+                            <td class="px-4 py-3">16/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">6</td>
+                            <td class="px-4 py-3 font-semibold">Dewi Lestari</td>
+                            <td class="px-4 py-3">XI TKJ 1</td>
+                            <td class="px-4 py-3">Keyboard USB</td>
+                            <td class="px-4 py-3">13/11/2026</td>
+                            <td class="px-4 py-3">16/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">7</td>
+                            <td class="px-4 py-3 font-semibold">Raka Pratama</td>
+                            <td class="px-4 py-3">XII TKJ 2</td>
+                            <td class="px-4 py-3">Headphone</td>
+                            <td class="px-4 py-3">14/11/2026</td>
+                            <td class="px-4 py-3">17/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">8</td>
+                            <td class="px-4 py-3 font-semibold">Nadia Putri</td>
+                            <td class="px-4 py-3">XI RPL 1</td>
+                            <td class="px-4 py-3">Webcam</td>
+                            <td class="px-4 py-3">15/11/2026</td>
+                            <td class="px-4 py-3">18/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">9</td>
+                            <td class="px-4 py-3 font-semibold">Fajar Nugroho</td>
+                            <td class="px-4 py-3">X RPL 2</td>
+                            <td class="px-4 py-3">Mouse Kabel</td>
+                            <td class="px-4 py-3">16/11/2026</td>
+                            <td class="px-4 py-3">19/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="border-b border-[#DBE0EE] hover:bg-[#F4F5FB] duration-75">
+                            <td class="px-4 py-3">10</td>
+                            <td class="px-4 py-3 font-semibold">Intan Permata</td>
+                            <td class="px-4 py-3">XII RPL 2</td>
+                            <td class="px-4 py-3">Keyboard USB</td>
+                            <td class="px-4 py-3">16/11/2026</td>
+                            <td class="px-4 py-3">19/11/2026</td>
+                            <td class="px-4 py-3">
+                                <div class="flex justify-center">
+                                    <a href="#" class="hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg" title="Detail">
+                                        <svg width="4" height="16" viewBox="0 0 4 16" fill="#1D1B20" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="2" cy="2" r="2"/>
+                                    <circle cx="2" cy="8" r="2"/>
+                                    <circle cx="2" cy="14" r="2"/>
+                                </svg>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="flex flex-row items-center justify-center gap-2">
+                <a href="#" class="bg-white hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]" title="Sebelumnya">
+                    <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L2 6L7 11" stroke="#18267B" stroke-width="2"/></svg>
+                </a>
+                <a href="#" class="bg-[#003DC7] text-white flex flex-row items-center justify-center w-8 h-8 rounded-lg font-space-grotesk font-semibold shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">1</a>
+                <a href="#" class="bg-white text-[#18267B] hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg font-space-grotesk font-semibold shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">2</a>
+                <a href="#" class="bg-white text-[#18267B] hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg font-space-grotesk font-semibold shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">3</a>
+                <a href="#" class="bg-white text-[#18267B] hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg font-space-grotesk font-semibold shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">4</a>
+                <a href="#" class="bg-white text-[#18267B] hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg font-space-grotesk font-semibold shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">5</a>
+                <a href="#" class="bg-white hover:bg-[#DDE1FF] duration-75 flex flex-row items-center justify-center w-8 h-8 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]" title="Selanjutnya">
+                    <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1L6 6L1 11" stroke="#18267B" stroke-width="2"/></svg>
+                </a>
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>
