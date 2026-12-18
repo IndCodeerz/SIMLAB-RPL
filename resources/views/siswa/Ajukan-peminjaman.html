@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../../../public/images/logo.png">
+    <title>Ajukan Peminjaman SIMLAB</title>
+    <link rel="stylesheet" href="../../css/output.css">
+</head>
+
+<body class="flex flex-col h-screen">
+
+    <div class="grid h-full grid-cols-[16rem_1fr] grid-rows-[4rem_1fr]">
+
+        <header class="flex items-center gap-4 bg-[#000D60] px-4">
+            <button type="button"
+                class="hover:bg-[#212E83] cursor-pointer duration-75 flex flex-row items-center justify-center w-10 h-10 rounded-lg">
+                <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line y1="2.5" x2="30" y2="2.5" stroke-width="5" stroke="white" />
+                    <line y1="15" x2="30" y2="15" stroke-width="6" stroke="white" />
+                    <line y1="27.5" x2="30" y2="27.5" stroke-width="5" stroke="white" />
+                </svg>
+
+            </button>
+            <div class="flex flex-row items-center">
+                <a href="dashboard.html" class="text-white font-syne font-bold text-3xl uppercase">simlab</a>
+            </div>
+        </header>
+
+        <header class="flex items-center justify-between gap-3 bg-white px-8 border-b border-gray-300">
+            <p class="font-montserrat font-bold text-2xl">Ajukan Peminjaman</p>
+
+        </header>
+
+        <aside class="flex flex-col justify-between">
+            <nav class="flex flex-col gap-4 p-4 font-space-grotesk text-white text-lg">
+
+                <a href="dashboard.html"
+                    class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.6667 10V0H30V10H16.6667ZM0 16.6667V0H13.3333V16.6667H0ZM16.6667 30V13.3333H30V30H16.6667ZM0 30V20H13.3333V30H0ZM3.33333 13.3333H10V3.33333H3.33333V13.3333ZM20 26.6667H26.6667V16.6667H20V26.6667ZM20 6.66667H26.6667V3.33333H20V6.66667ZM3.33333 26.6667H10V23.3333H3.33333V26.6667Z"
+                                fill="white" />
+                        </svg>
+                    </div>
+                    <span class="truncate">Dashboard</span>
+                </a>
+
+                <a href="Ajukan-peminjaman.html" class="bg-[#003DC7] flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg width="20" height="20" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M29.9679 0H0V3V19.5H15.9829V16.5H2.90012V3H6.10234H9.30455H15.709H22.8385H26.4717V8H29.9679V0Z"
+                                fill="white" />
+                            <path d="M29.999 30H18.3984V12H29.999V30ZM21.2988 15V27H27.0996V15H21.2988Z" fill="white" />
+                            <path d="M0 27H15.9829V30H0V27Z" fill="white" />
+                            <path d="M3.99512 24H15.9823V26H3.99512V24Z" fill="white" />
+                            <path d="M6.99316 21H15.9835V23H6.99316V21Z" fill="white" />
+                            <rect x="23.2324" y="17" width="1.93341" height="2" fill="white" />
+                        </svg>
+                    </div>
+                    <span class="truncate">Ajukan Peminjaman</span>
+                </a>
+
+                <a href="pengembalian.html"
+                    class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                            class="bi bi-arrow-90deg-left" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M1.146 4.854a.5.5 0 0 1 0-.708l4-4a.5.5 0 1 1 .708.708L2.707 4H12.5A2.5 2.5 0 0 1 15 6.5v8a.5.5 0 0 1-1 0v-8A1.5 1.5 0 0 0 12.5 5H2.707l3.147 3.146a.5.5 0 1 1-.708.708z" />
+                        </svg>
+
+                    </div>
+                    <span class="truncate">Pengembalian Barang</span>
+                </a>
+
+                <a href="riwayat.html"
+                    class="hover:bg-[#003DC7] duration-150 flex flex-row items-center gap-4 h-10 rounded-lg">
+                    <div class="w-10 flex flex-row justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                            class="bi bi-clock-history" viewBox="0 0 16 16">
+                            <path
+                                d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+                            <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+                            <path
+                                d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+                        </svg>
+
+                    </div>
+                    <span class="truncate">Riwayat</span>
+                </a>
+
+            </nav>
+
+            <a href="akun.html"
+                class="h-auto border-t-2 border-white py-4 px-4 flex gap-4 font-montserrat items-center hover:bg-[#003DC7] duration-150">
+                <div class="bg-white rounded-full h-10 w-10">
+                    <img src="../../../public/images/profile.png" alt="Profile" class="w-full h-full">
+                </div>
+                <div class="flex flex-col">
+                    <p class="text-base text-white font-semibold">Nama User</p>
+                    <p class="text-sm text-white font-semibold">User</p>
+                </div>
+            </a>
+
+
+        </aside>
+
+        <main class="overflow-y-auto px-8 py-10 flex flex-col gap-6">
+
+            <form id="form-pinjam"
+                class="bg-white flex flex-col w-full h-fit p-6 gap-4 rounded-lg shadow-[0_1px_4px_0px_rgba(0,0,0,0.25)]">
+
+                <!-- judul -->
+                <div class="flex flex-col gap-2">
+                    <h1 class="text-5xl font-extrabold font-montserrat italic text-gray-900">Formulir Peminjaman</h1>
+                    <div class="w-full h-0.5 bg-[#E7EAF2]"></div>
+                </div>
+
+                <div class="grid lg:grid-cols-2 grid-rows w-full h-fit gap-x-10 gap-y-4">
+
+                    <!-- kolom kiri: data peminjam -->
+                    <div class="flex flex-col gap-4">
+
+                        <div class="flex flex-col gap-1">
+                            <label for="nama" class="font-montserrat font-semibold text-2xl uppercase">Nama</label>
+                            <input id="nama" type="text" value="Syabil Arkan Dhiya Kavi" readonly
+                                class="bg-[#E7EAF2] outline-none w-full h-12 px-4 text-lg font-montserrat text-gray-600 rounded-lg">
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <label for="nis" class="font-montserrat font-semibold text-2xl uppercase">NIS</label>
+                            <input id="nis" type="text" value="12404004478" readonly
+                                class="bg-[#E7EAF2] outline-none w-full h-12 px-4 text-lg font-montserrat text-gray-600 rounded-lg">
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <label for="kelas" class="font-montserrat font-semibold text-2xl uppercase">Kelas</label>
+                            <input id="kelas" type="text" value="XII RPL 2" readonly
+                                class="bg-[#E7EAF2] outline-none w-full h-12 px-4 text-lg font-montserrat text-gray-600 rounded-lg">
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <label for="tgl-pinjam" class="font-montserrat font-semibold text-2xl uppercase">Tanggal
+                                Peminjaman</label>
+                            <div class="relative">
+                                <input id="tgl-pinjam" type="date" required
+                                    class="bg-[#E7EAF2] cursor-pointer outline-none w-full h-12 px-4 text-center text-lg font-montserrat font-semibold text-gray-700 rounded-lg [&::-webkit-calendar-picker-indicator]:opacity-0 [&::-webkit-calendar-picker-indicator]:absolute [&::-webkit-calendar-picker-indicator]:inset-0 [&::-webkit-calendar-picker-indicator]:w-full [&::-webkit-calendar-picker-indicator]:h-full [&::-webkit-calendar-picker-indicator]:cursor-pointer">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <label for="tgl-kembali" class="font-montserrat font-semibold text-2xl uppercase">Tanggal
+                                Pengembalian</label>
+                            <div class="relative">
+                                <input id="tgl-kembali" type="date" required
+                                    class="bg-[#E7EAF2] cursor-pointer outline-none w-full h-12 px-4 text-center text-lg font-montserrat font-semibold text-gray-700 rounded-lg [&::-webkit-calendar-picker-indicator]:opacity-0 [&::-webkit-calendar-picker-indicator]:absolute [&::-webkit-calendar-picker-indicator]:inset-0 [&::-webkit-calendar-picker-indicator]:w-full [&::-webkit-calendar-picker-indicator]:h-full [&::-webkit-calendar-picker-indicator]:cursor-pointer">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- kolom kanan: pilih alat -->
+                    <div class="flex flex-col gap-4">
+
+                        <div class="flex flex-col gap-1">
+                            <label for="cari-alat" class="font-montserrat font-semibold text-2xl uppercase">Cari
+                                Alat</label>
+                            <div class="bg-[#E7EAF2] flex flex-col w-full px-4 rounded-lg">
+                                <div class="flex flex-row items-center gap-4 h-12 border-b border-gray-400">
+                                    <input id="cari-alat" type="text" autocomplete="off" placeholder="Cari nama alat"
+                                        class="bg-transparent outline-none w-full text-lg font-montserrat text-gray-700 placeholder:text-gray-400">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#8A8A8A"
+                                        class="bi bi-search shrink-0" viewBox="0 0 16 16">
+                                        <path
+                                            d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                                    </svg>
+                                </div>
+                                <ul id="hasil-alat" class="flex flex-col py-1 font-montserrat text-lg text-gray-700">
+                                    <li
+                                        class="alat-item cursor-pointer hover:bg-[#C9D0F5] duration-75 h-12 flex items-center px-0 rounded-md">
+                                        <span class="px-4">Kabel</span> </li>
+                                    <li
+                                        class="alat-item cursor-pointer hover:bg-[#C9D0F5] duration-75 h-12 flex items-center px-0 rounded-md">
+                                        <span class="px-4">Keyboard</span> </li>
+                                    <li
+                                        class="alat-item cursor-pointer hover:bg-[#C9D0F5] duration-75 h-12 flex items-center px-0 rounded-md">
+                                        <span class="px-4">Keyboard</span> </li>
+                                    <li
+                                        class="alat-item cursor-pointer hover:bg-[#C9D0F5] duration-75 h-12 flex items-center px-0 rounded-md">
+                                        <span class="px-4">Terminal</span> </li>
+                                    <li
+                                        class="alat-item cursor-pointer hover:bg-[#C9D0F5] duration-75 h-12 flex items-center px-0 rounded-md">
+                                        <span class="px-4">HDMI to VGA</span> </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- preview alat -->
+                        <div
+                            class="bg-[#E7EAF2] flex flex-col w-full h-64 justify-center items-center gap-2 rounded-lg overflow-hidden">
+                            <!-- <img id="gambar-alat" src="../../../public/images/alat.png" alt="Gambar alat"
+                                class="hidden w-full h-full object-contain"> -->
+                            <div id="gambar-kosong" class="flex flex-col items-center gap-2">
+                                <svg width="200" height="auto" viewBox="0 0 295 169" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M192.885 159.961L192.305 162.904L192.885 159.961ZM147.478 123.274L144.955 124.898V124.898L147.478 123.274ZM132.155 46.8855L134.936 48.0104V48.0104L132.155 46.8855ZM165.53 14.3974L165.909 17.3734L165.53 14.3974ZM206.56 39.4268L209.088 37.8123L206.56 39.4268ZM198.174 100.555L195.468 99.2607L195.425 99.3501L195.388 99.442L198.174 100.555ZM178.032 116.871L179.423 119.529V119.529L178.032 116.871ZM124.684 130.785L124.773 127.787L124.684 130.785ZM283.525 152.465L283.278 149.475C279.062 149.824 275.212 150.323 271.626 150.917L272.117 153.877L272.608 156.837C276.041 156.267 279.728 155.789 283.772 155.455L283.525 152.465ZM249.737 158.992L249.001 156.083C241.967 157.863 235.17 159.379 226.95 159.884L227.134 162.879L227.318 165.873C236.1 165.334 243.324 163.709 250.473 161.9L249.737 158.992ZM204.23 161.858L204.629 158.884C201.171 158.421 197.465 157.806 193.465 157.017L192.885 159.961L192.305 162.904C196.414 163.714 200.242 164.35 203.831 164.831L204.23 161.858ZM192.885 159.961L193.465 157.017C190.989 156.529 188.673 155.932 186.497 155.232L185.578 158.088L184.659 160.943C187.071 161.719 189.613 162.373 192.305 162.904L192.885 159.961ZM172.05 151.538L173.735 149.056C169.85 146.418 166.373 143.241 163.06 139.527L160.821 141.524L158.583 143.521C162.154 147.525 165.995 151.053 170.365 154.02L172.05 151.538ZM151.641 129.568L154.117 127.874C152.759 125.888 151.393 123.813 150 121.65L147.478 123.274L144.955 124.898C146.369 127.093 147.766 129.216 149.165 131.262L151.641 129.568ZM147.478 123.274L150 121.65C148.164 118.798 146.405 115.951 144.747 113.103L142.154 114.612L139.562 116.121C141.273 119.061 143.08 121.986 144.955 124.898L147.478 123.274ZM133.158 96.3995L135.949 95.3013C133.484 89.0347 131.766 82.7611 131.034 76.434L128.054 76.779L125.074 77.124C125.877 84.0661 127.751 90.8493 130.366 97.4977L133.158 96.3995ZM129.101 56.5738L132.027 57.2379C132.716 54.2011 133.675 51.1268 134.936 48.0104L132.155 46.8855L129.374 45.7606C127.995 49.1689 126.938 52.5511 126.175 55.9096L129.101 56.5738ZM132.155 46.8855L134.936 48.0104C136.502 44.1385 138.151 40.5065 139.97 37.1845L137.338 35.7438L134.707 34.3031C132.742 37.8916 130.996 41.7499 129.374 45.7606L132.155 46.8855ZM153.849 18.0116L155.256 20.6616C158.331 19.0298 161.838 17.8918 165.909 17.3734L165.53 14.3974L165.151 11.4215C160.396 12.0268 156.189 13.374 152.443 15.3615L153.849 18.0116ZM165.53 14.3974L165.909 17.3734C170.012 16.851 173.824 17.1501 177.382 18.1009L178.156 15.2026L178.931 12.3043C174.62 11.1522 170.024 10.801 165.151 11.4215L165.53 14.3974ZM198.97 29.2179L196.717 31.1984C199.334 34.1758 201.769 37.4989 204.031 41.0413L206.56 39.4268L209.088 37.8123C206.695 34.0637 204.079 30.486 201.224 27.2373L198.97 29.2179ZM206.56 39.4268L204.031 41.0413C205.189 42.8541 206.023 44.9972 206.56 47.4295L209.49 46.7821L212.419 46.1347C211.762 43.1609 210.697 40.3315 209.088 37.8123L206.56 39.4268ZM209.807 62.6313L206.83 62.2602C206.2 67.3188 205.009 72.5104 203.613 77.371L206.497 78.1989L209.38 79.0268C210.833 73.9666 212.104 68.4581 212.784 63.0024L209.807 62.6313ZM201.311 93.2538L198.525 92.1414C197.644 94.3481 196.875 96.1388 196.328 97.3733C196.054 97.9904 195.836 98.468 195.689 98.7885C195.615 98.9488 195.558 99.0697 195.521 99.1492C195.502 99.1889 195.488 99.2182 195.479 99.2369C195.475 99.2463 195.472 99.2529 195.47 99.2569C195.469 99.2589 195.468 99.2602 195.468 99.2609C195.468 99.2612 195.468 99.2613 195.468 99.2613C195.468 99.2613 195.468 99.2613 195.468 99.2612C195.468 99.2611 195.468 99.261 195.468 99.261C195.468 99.2609 195.468 99.2607 198.174 100.555C200.881 101.849 200.881 101.849 200.881 101.849C200.881 101.849 200.881 101.849 200.881 101.849C200.881 101.849 200.881 101.848 200.882 101.848C200.882 101.847 200.882 101.846 200.883 101.845C200.884 101.843 200.885 101.84 200.887 101.837C200.89 101.83 200.895 101.82 200.9 101.808C200.912 101.783 200.929 101.748 200.95 101.702C200.994 101.61 201.056 101.477 201.136 101.303C201.296 100.957 201.526 100.451 201.813 99.8043C202.386 98.5111 203.185 96.6511 204.097 94.3662L201.311 93.2538ZM198.174 100.555C195.388 99.442 195.389 99.4409 195.389 99.4398C195.39 99.4394 195.39 99.4383 195.39 99.4375C195.391 99.4361 195.391 99.4347 195.392 99.4333C195.393 99.4305 195.394 99.4278 195.395 99.4252C195.397 99.4201 195.399 99.4155 195.401 99.4114C195.404 99.4031 195.407 99.3968 195.409 99.3924C195.413 99.3835 195.413 99.3824 195.41 99.3887C195.405 99.4014 195.384 99.4441 195.347 99.5154C195.272 99.6578 195.126 99.9154 194.885 100.276C194.402 100.996 193.533 102.134 192.067 103.59L194.181 105.718L196.295 107.847C198.029 106.125 199.156 104.681 199.871 103.614C200.227 103.081 200.48 102.644 200.654 102.315C200.741 102.15 200.808 102.013 200.858 101.905C200.883 101.85 200.903 101.803 200.92 101.764C200.929 101.744 200.936 101.726 200.943 101.71C200.946 101.702 200.949 101.695 200.952 101.688C200.954 101.684 200.955 101.681 200.956 101.678C200.957 101.676 200.958 101.674 200.958 101.673C200.959 101.672 200.959 101.671 200.959 101.671C200.96 101.669 200.96 101.668 198.174 100.555ZM183.747 113.642L182.18 111.084C180.537 112.091 178.698 113.137 176.642 114.213L178.032 116.871L179.423 119.529C181.594 118.394 183.551 117.28 185.315 116.2L183.747 113.642ZM178.032 116.871L176.642 114.213C172.701 116.274 168.553 118.193 164.273 119.901L165.385 122.687L166.497 125.474C170.972 123.688 175.306 121.683 179.423 119.529L178.032 116.871ZM138.572 129.984L138.16 127.012C133.638 127.638 129.151 127.917 124.773 127.787L124.684 130.785L124.595 133.784C129.346 133.925 134.17 133.622 138.984 132.955L138.572 129.984ZM124.684 130.785L124.773 127.787C121.1 127.678 117.494 127.477 113.948 127.182L113.699 130.172L113.45 133.162C117.108 133.466 120.82 133.672 124.595 133.784L124.684 130.785ZM91.9359 127.019L92.5567 124.084C85.4891 122.589 78.6019 120.63 71.8162 118.167L70.7926 120.987L69.769 123.807C76.8222 126.367 83.9788 128.402 91.315 129.954L91.9359 127.019ZM50.6855 112.088L52.0777 109.431C48.934 107.784 45.7936 106.015 42.6483 104.118L41.0995 106.688L39.5508 109.257C42.7952 111.213 46.04 113.041 49.2934 114.745L50.6855 112.088Z"
+                                        fill="#A8A8A8" />
+                                    <path
+                                        d="M48.7765 70.4328C45.3913 69.6977 36.6811 74.4676 32.0815 80.582C30.3318 82.9079 27.2937 86.0753 28.4736 87.1208C29.6535 88.1663 32.416 90.4323 34.0268 91.1324C36.0404 92.0075 49.7534 86.2574 54.3428 79.4478C58.0143 74.0002 52.1618 71.168 48.7765 70.4328Z"
+                                        fill="#A8A8A8" />
+                                    <path
+                                        d="M32.0815 80.582L31.6856 80.2748V80.2748L32.0815 80.582ZM48.7765 70.4328L48.6763 70.925V70.925L48.7765 70.4328ZM54.3428 79.4478L53.932 79.1616L54.3428 79.4478ZM34.0268 91.1324L33.8342 91.5948V91.5948L34.0268 91.1324ZM28.4736 87.1208L28.1485 87.4986V87.4986L28.4736 87.1208ZM32.0815 80.582L31.6856 80.2748C34.033 77.1543 37.4144 74.3928 40.6328 72.5028C42.2436 71.5569 43.8264 70.8216 45.2327 70.3688C46.6228 69.9213 47.9024 69.7291 48.8768 69.9407L48.7765 70.4328L48.6763 70.925C47.9581 70.769 46.8795 70.8974 45.5405 71.3285C44.2178 71.7544 42.7009 72.4559 41.136 73.3749C38.0031 75.2147 34.7296 77.8953 32.4773 80.8892L32.0815 80.582ZM48.7765 70.4328L48.8768 69.9407C50.6118 70.3175 53.0329 71.2388 54.5598 72.8229C55.3332 73.6253 55.8958 74.6183 55.993 75.8069C56.0901 76.9945 55.7166 78.3053 54.7536 79.7341L54.3428 79.4478L53.932 79.1616C54.8048 77.8666 55.0766 76.7805 55.0031 75.8819C54.9297 74.9843 54.5061 74.2019 53.8521 73.5234C52.5243 72.1457 50.3265 71.2833 48.6763 70.925L48.7765 70.4328ZM54.3428 79.4478L54.7536 79.7341C52.3868 83.2459 47.7185 86.4324 43.4458 88.6215C41.2998 89.721 39.2284 90.5817 37.5577 91.1138C36.7234 91.3795 35.9778 91.5668 35.3665 91.6588C35.0609 91.7048 34.779 91.7285 34.5305 91.7235C34.2885 91.7186 34.0443 91.686 33.8342 91.5948L34.0268 91.1324L34.2194 90.6701C34.261 90.6882 34.3599 90.7133 34.5422 90.717C34.7181 90.7205 34.9417 90.7038 35.2128 90.663C35.7547 90.5814 36.4467 90.4099 37.2529 90.1532C38.8631 89.6404 40.8843 88.8021 42.9919 87.7223C47.2266 85.5527 51.7095 82.4594 53.932 79.1616L54.3428 79.4478ZM34.0268 91.1324L33.8342 91.5948C32.9693 91.2189 31.8346 90.4444 30.794 89.6589C29.7427 88.8652 28.7469 88.0288 28.1485 87.4986L28.4736 87.1208L28.7988 86.7431C29.3802 87.2583 30.3556 88.0777 31.3832 88.8534C32.4216 89.6373 33.4734 90.3459 34.2194 90.6701L34.0268 91.1324ZM28.4736 87.1208L28.1485 87.4986C27.6304 87.0395 27.6506 86.3857 27.8189 85.8332C27.9884 85.2763 28.3487 84.6578 28.7702 84.0423C29.197 83.419 29.7142 82.7596 30.2269 82.1189C30.7442 81.4725 31.2541 80.8484 31.6856 80.2748L32.0815 80.582L32.4773 80.8892C32.034 81.4786 31.508 82.1226 31.0004 82.7569C30.4882 83.397 29.9916 84.0309 29.5877 84.6208C29.1784 85.2186 28.8911 85.7334 28.7682 86.1372C28.6439 86.5452 28.7269 86.6794 28.7988 86.7431L28.4736 87.1208Z"
+                                        fill="#A8A8A8" />
+                                    <path
+                                        d="M16.2113 128.772C13.8347 126.209 13.3063 116.151 16.0425 108.97C17.0834 106.238 18.1602 101.948 19.6504 102.431C21.1406 102.914 24.4772 104.139 25.9019 105.177C27.6827 106.474 29.9902 121.395 26.6656 128.928C24.0059 134.955 18.5879 131.336 16.2113 128.772Z"
+                                        fill="#A8A8A8" />
+                                    <path
+                                        d="M16.0425 108.97L15.579 108.785V108.785L16.0425 108.97ZM16.2113 128.772L16.5719 128.429V128.429L16.2113 128.772ZM26.6656 128.928L26.212 128.72L26.6656 128.928ZM25.9019 105.177L26.1895 104.769V104.769L25.9019 105.177ZM19.6504 102.431L19.7981 101.951V101.951L19.6504 102.431ZM16.0425 108.97L15.579 108.785C14.1826 112.45 13.6248 116.828 13.7131 120.611C13.7573 122.504 13.9637 124.263 14.3151 125.722C14.6625 127.164 15.1666 128.378 15.8507 129.116L16.2113 128.772L16.5719 128.429C16.0677 127.886 15.6145 126.88 15.2799 125.491C14.9494 124.119 14.749 122.434 14.7061 120.595C14.6201 116.913 15.1662 112.671 16.506 109.154L16.0425 108.97ZM16.2113 128.772L15.8507 129.116C17.0688 130.429 19.1002 132.057 21.2226 132.562C22.2976 132.817 23.4229 132.791 24.4702 132.257C25.5166 131.724 26.4217 130.718 27.1193 129.137L26.6656 128.928L26.212 128.72C25.5797 130.153 24.8102 130.954 24.0184 131.357C23.2275 131.76 22.3511 131.798 21.442 131.582C19.5963 131.143 17.7304 129.679 16.5719 128.429L16.2113 128.772ZM26.6656 128.928L27.1193 129.137C28.8338 125.252 29.0789 119.533 28.6933 114.678C28.4996 112.239 28.1445 109.989 27.722 108.259C27.5111 107.395 27.2805 106.648 27.0399 106.069C26.9195 105.779 26.7928 105.521 26.6594 105.308C26.5295 105.1 26.3753 104.904 26.1895 104.769L25.9019 105.177L25.6142 105.585C25.6511 105.612 25.7235 105.685 25.8214 105.841C25.9159 105.992 26.0181 106.196 26.1248 106.453C26.3382 106.967 26.5541 107.658 26.758 108.493C27.1651 110.16 27.513 112.355 27.7032 114.75C28.0854 119.563 27.822 125.071 26.212 128.72L26.6656 128.928ZM25.9019 105.177L26.1895 104.769C25.4246 104.212 24.1851 103.627 22.9854 103.13C21.7731 102.628 20.5539 102.196 19.7981 101.951L19.6504 102.431L19.5026 102.91C20.2371 103.148 21.4313 103.571 22.6161 104.062C23.8134 104.557 24.9545 105.104 25.6142 105.585L25.9019 105.177ZM19.6504 102.431L19.7981 101.951C19.1438 101.739 18.606 102.097 18.2301 102.531C17.8512 102.968 17.5199 103.603 17.2228 104.289C16.922 104.985 16.638 105.778 16.3672 106.557C16.0941 107.343 15.8357 108.111 15.579 108.785L16.0425 108.97L16.506 109.154C16.7697 108.462 17.0364 107.67 17.3044 106.898C17.5749 106.12 17.8483 105.358 18.1331 104.7C18.4216 104.033 18.7039 103.515 18.9786 103.199C19.2562 102.878 19.4119 102.881 19.5026 102.91L19.6504 102.431Z"
+                                        fill="#A8A8A8" />
+                                    <circle cx="11.0237" cy="11.0237" r="11.0237"
+                                        transform="matrix(0.489928 -0.871751 0.871766 0.489944 13.459 101.138)"
+                                        fill="#A8A8A8" />
+                                </svg>
+
+                                <p class="text-[#A8A8A8] font-ibm-plex-mono font-medium italic">Pilih alat dulu</p>
+                            </div>
+                        </div>
+
+                        <!-- jumlah -->
+                        <div class="flex flex-row items-center justify-center gap-3">
+                            <p class="font-montserrat font-semibold text-2xl uppercase">Jumlah</p>
+                            <button type="button" id="tambah"
+                                class="bg-[#0057FF] hover:bg-[#003DC7] cursor-pointer duration-150 flex items-center justify-center w-10 h-10 rounded-sm text-white text-3xl font-bold">+</button>
+                            <span id="jumlah" class="text-3xl font-montserrat text-[#000D60] w-8 text-center">0</span>
+                            <button type="button" id="kurang"
+                                class="bg-[#0057FF] hover:bg-[#003DC7] cursor-pointer duration-150 flex items-center justify-center w-10 h-10 rounded-sm text-white text-3xl font-bold">-</button>
+                            <span class="text-red-600 underline font-ibm-plex-mono text-base">Maks 3 alat</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- keperluan -->
+                <div class="flex flex-col gap-1">
+                    <p class="font-montserrat font-semibold text-2xl uppercase">Keperluan Peminjaman</p>
+                    <div class="bg-[#E7EAF2] flex flex-col w-full p-4 gap-4 rounded-lg">
+                        <div class="flex flex-wrap gap-x-10 gap-y-3 font-montserrat text-lg text-gray-700 px-2">
+                            <label class="flex flex-row items-center gap-3 cursor-pointer">
+                                <input type="radio" name="keperluan" value="harian" class="w-5 h-5 accent-[#0057FF]">
+                                Penggunaan sehari-hari
+                            </label>
+                            <label class="flex flex-row items-center gap-3 cursor-pointer">
+                                <input type="radio" name="keperluan" value="praktik" class="w-5 h-5 accent-[#0057FF]">
+                                Praktik Kejuruan
+                            </label>
+                            <label class="flex flex-row items-center gap-3 cursor-pointer">
+                                <input type="radio" name="keperluan" value="eskul" class="w-5 h-5 accent-[#0057FF]">
+                                Eskul/lomba
+                            </label>
+                            <label class="flex flex-row items-center gap-3 cursor-pointer">
+                                <input type="radio" name="keperluan" value="lainnya" class="w-5 h-5 accent-[#0057FF]">
+                                Lainnya
+                            </label>
+                        </div>
+                        <input id="keterangan" type="text" placeholder="Berikan keterangan..." disabled
+                            class="bg-[#B9C2E3] outline-none w-full h-14 px-4 text-lg font-montserrat text-gray-800 placeholder:text-white rounded-lg disabled:cursor-not-allowed">
+                    </div>
+                </div>
+
+                <!-- tombol -->
+                <div class="flex flex-row gap-6">
+                    <button type="submit"
+                        class="bg-[#003DC7] hover:bg-[#000D60] cursor-pointer duration-150 w-full h-14 rounded-full text-white font-montserrat font-semibold text-2xl uppercase">Ajukan</button>
+                    <button type="reset" id="batal"
+                        class="bg-[#8F94AF] hover:bg-[#767B99] cursor-pointer duration-150 w-full h-14 rounded-full text-white font-montserrat font-semibold text-2xl uppercase">Batal</button>
+                </div>
+
+            </form>
+        </main>
+    </div>
+
+    <script>
+        const MAKS = 3;
+        let jumlah = 0;
+
+        const elJumlah = document.getElementById("jumlah");
+        const cari = document.getElementById("cari-alat");
+        const items = document.querySelectorAll(".alat-item");
+        const gambar = document.getElementById("gambar-alat");
+        const gambarKosong = document.getElementById("gambar-kosong");
+        const tglPinjam = document.getElementById("tgl-pinjam");
+        const tglKembali = document.getElementById("tgl-kembali");
+        const keterangan = document.getElementById("keterangan");
+
+        // cari alat
+        cari.addEventListener("input", () => {
+            const q = cari.value.toLowerCase();
+            items.forEach((li) => {
+                li.classList.toggle("hidden", !li.textContent.toLowerCase().includes(q));
+            });
+        });
+
+        // pilih alat
+        items.forEach((li) => {
+            li.addEventListener("click", () => {
+                cari.value = li.textContent;
+                gambar.classList.remove("hidden");
+                gambarKosong.classList.add("hidden");
+            });
+        });
+
+        // jumlah
+        document.getElementById("tambah").addEventListener("click", () => {
+            if (jumlah < MAKS) elJumlah.textContent = ++jumlah;
+        });
+        document.getElementById("kurang").addEventListener("click", () => {
+            if (jumlah > 0) elJumlah.textContent = --jumlah;
+        });
+
+        // tanggal kembali tidak boleh sebelum tanggal pinjam
+        tglPinjam.addEventListener("change", () => {
+            tglKembali.min = tglPinjam.value;
+            if (tglKembali.value && tglKembali.value < tglPinjam.value) tglKembali.value = "";
+        });
+
+        // keterangan aktif kalau pilih "Lainnya"
+        document.querySelectorAll('input[name="keperluan"]').forEach((r) => {
+            r.addEventListener("change", () => {
+                keterangan.disabled = r.value !== "lainnya";
+                if (keterangan.disabled) keterangan.value = "";
+            });
+        });
+
+        // batal = reset form
+        document.getElementById("batal").addEventListener("click", () => {
+            jumlah = 0;
+            elJumlah.textContent = 0;
+            keterangan.disabled = true;
+            gambar.classList.add("hidden");
+            gambarKosong.classList.remove("hidden");
+            items.forEach((li) => li.classList.remove("hidden"));
+        });
+    </script>
+</body>
+
+</html>
